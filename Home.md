@@ -1,6 +1,7 @@
-# Welcome to the Steamy wiki!
+## Welcome to the Steamy wiki!
 
-## Here we have notes from our weekly meetings, and information about in-game modules.
+### Here we have notes from our weekly meetings, and information about in-game modules.
 
 ***
+
 
